@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم قولدن Golden — السلماني، بنغازي | المنيو والطلب</title>
+<meta name="description" content="مطعم قولدن فاست فود في السلماني مقابل جزيرة الجرات بنغازي: توستر، برجر فرن، ديناميت، سندوتشات وبوكسات. اطلب واتساب 0918812333">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23D92323'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-size='58' font-weight='900' fill='%23FFC400' font-family='Arial'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Kufi;src:url(assets/kufi-xb.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:SansAr;src:url(assets/sans-r.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:SansAr;src:url(assets/sans-b.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--red:#D92323;--maroon:#7A0E0E;--gold:#FFC400;--ink:#1A1207;--paper:#FFF9EC;--green:#128C4B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:SansAr,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.kufi{font-family:Kufi,"Noto Kufi Arabic",sans-serif;line-height:1.25}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+/* top bar */
+.top{background:var(--maroon);color:#fff;position:sticky;top:0;z-index:50}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Kufi;font-size:24px}
+.logo .g{width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--maroon);display:grid;place-items:center;font-size:26px;font-weight:900;font-family:Arial}
+.logo small{display:block;font-size:11px;font-family:Arial;letter-spacing:.35em;color:var(--gold)}
+.top nav{margin-inline-start:auto;display:flex;gap:20px;font-weight:700}
+.top nav a:hover{color:var(--gold)}
+.callbtn{background:var(--gold);color:var(--ink);font-weight:700;padding:8px 18px;border-radius:999px;white-space:nowrap}
+@media(max-width:640px){.top nav{display:none}}
+/* hero poster */
+.hero{background:var(--gold);background-image:radial-gradient(rgba(122,14,14,.16) 1.6px,transparent 1.7px);background-size:22px 22px;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:10px;padding-top:34px;padding-bottom:20px}
+.hero .where{font-weight:700;color:var(--maroon);font-size:18px}
+.hero h1{font-size:clamp(84px,17vw,190px);color:var(--red);line-height:1.05;text-shadow:6px 6px 0 var(--maroon)}
+.hero .latin{font-family:Arial;font-weight:900;letter-spacing:.55em;font-size:clamp(15px,3vw,26px);color:var(--ink)}
+.hero .slogan{font-size:clamp(19px,3.4vw,27px);font-weight:700;margin:14px 0 22px;max-width:22ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 30px;border-radius:999px;font-weight:700;font-size:18px;border:3px solid var(--ink);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.97)}
+.btn.red{background:var(--red);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.heroimg{position:relative}
+.heroimg img{width:100%;background:#fff;border:4px solid var(--ink);border-radius:999px 999px 26px 26px;box-shadow:10px 10px 0 var(--red);padding:6% 4% 0}
+.badge{position:absolute;top:6%;inset-inline-start:-4%;width:104px;height:104px}
+.badge svg{width:100%;height:100%;animation:spin 16s linear infinite}
+.badge .core{position:absolute;inset:0;background:var(--red);color:#fff;border:3px dashed var(--gold);border-radius:50%;display:grid;place-items:center;font-family:Kufi;font-size:17px;text-align:center;line-height:1.35;box-shadow:4px 4px 0 var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:22px}.heroimg{max-width:300px;margin:6px auto 0}.badge{width:88px;height:88px;inset-inline-start:-8%}.hero .slogan{max-width:none}.hero h1{font-size:92px}}
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;padding:9px 0;border-block:3px solid var(--ink)}
+.marquee .track{display:flex;gap:0;width:max-content;animation:mq 22s linear infinite;font-family:Kufi;font-size:20px;white-space:nowrap}
+.marquee span{padding:0 18px}
+.marquee b{color:var(--gold)}
+@keyframes mq{to{transform:translateX(50%)}}
+/* facts */
+.facts{border-bottom:3px solid var(--ink)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:18px 14px;border-inline-start:2px dashed rgba(26,18,7,.25)}
+.facts div:first-child{border-inline-start:0}
+.facts b{display:block;font-family:Kufi;color:var(--red);font-size:18px}
+@media(max-width:760px){.facts .wrap{grid-template-columns:1fr 1fr}.facts div{border-top:2px dashed rgba(26,18,7,.25)}}
+/* signature */
+.sig{padding:56px 0 10px}
+.sig h2,.menu h2{font-size:clamp(36px,6vw,58px);color:var(--maroon)}
+.sig .sub,.menu .sub{font-size:18px;max-width:60ch;margin:6px 0 28px}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.panel{border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff;box-shadow:7px 7px 0 var(--ink);display:flex;flex-direction:column}
+.panel:nth-child(2){transform:translateY(26px)}
+.panel img{height:230px;width:100%;object-fit:cover}
+.panel .body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.panel h3{font-size:30px;color:var(--red)}
+.panel .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:12px}
+.price{font-family:Kufi;font-size:26px;background:var(--gold);border:2px solid var(--ink);border-radius:12px;padding:2px 14px}
+.panel .order{background:var(--green);color:#fff;font-weight:700;padding:9px 20px;border-radius:999px}
+@media(max-width:860px){.panels{grid-template-columns:1fr}.panel:nth-child(2){transform:none}.panel img{height:200px}}
+/* menu */
+.menu{padding:70px 0 30px}
+.tools{position:sticky;top:62px;z-index:40;background:var(--paper);padding:12px 0;border-bottom:3px solid var(--ink)}
+.tools input{width:100%;font:inherit;font-size:18px;padding:12px 18px;border:3px solid var(--ink);border-radius:999px;background:#fff}
+.tools input:focus{outline:3px solid var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 2px;scrollbar-width:none}
+.chip{font:inherit;font-weight:700;white-space:nowrap;padding:7px 18px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;cursor:pointer}
+.chip.on{background:var(--red);color:#fff}
+.cat{padding-top:44px;scroll-margin-top:190px}
+.cat h3{font-size:clamp(30px,5vw,44px);color:var(--red);border-bottom:4px solid var(--gold);display:inline-block;padding-bottom:2px;margin-bottom:8px}
+.row{display:flex;align-items:center;gap:16px;padding:14px 6px;border-bottom:2px dashed rgba(26,18,7,.22)}
+.row img{width:92px;height:72px;object-fit:cover;border-radius:14px;border:2.5px solid var(--ink);flex:none}
+.rinfo{flex:1;min-width:0}
+.rinfo h4{font-size:20px;font-family:Kufi;font-weight:800}
+.rinfo p{color:#5a4a33;font-size:15.5px}
+.tag{display:inline-block;vertical-align:middle;margin-inline-start:8px;background:var(--red);color:#fff;font-family:SansAr;font-size:12px;font-weight:700;padding:1px 10px;border-radius:999px}
+.tag.demo{background:#fff;color:var(--maroon);border:1.5px dashed var(--maroon)}
+.rprice{font-family:Kufi;font-size:24px;white-space:nowrap}
+.rprice small{font-size:14px;color:#5a4a33}
+.row .order{background:var(--green);color:#fff;font-weight:700;padding:9px 18px;border-radius:999px;white-space:nowrap;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.row .order:active{transform:scale(.97)}
+.empty{display:none;text-align:center;padding:44px 0;font-size:19px;font-weight:700;color:var(--maroon)}
+@media(max-width:640px){.row{flex-wrap:wrap;gap:8px 12px}.row img{width:74px;height:60px}.rinfo{flex:1 1 calc(100% - 92px)}.rinfo h4{font-size:18px}.rprice{margin-inline-start:86px}.row .order{margin-inline-start:auto}}
+/* visit / footer */
+.visit{background:var(--maroon);color:#fff;margin-top:60px;padding:54px 0 0}
+.visit h2{color:var(--gold);font-size:clamp(34px,6vw,54px)}
+.visit .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding-bottom:40px}
+.visit p{font-size:18px}
+.phones a{display:block;font-family:Kufi;font-size:clamp(26px,5vw,38px);color:#fff;direction:ltr;text-align:right}
+.phones a:hover{color:var(--gold)}
+.legal{border-top:1px solid rgba(255,255,255,.25);padding:16px 0 90px;font-size:14px;color:rgba(255,255,255,.8)}
+@media(max-width:760px){.visit .grid{grid-template-columns:1fr}}
+.floatwa{position:fixed;bottom:16px;inset-inline-start:16px;z-index:60;background:var(--green);color:#fff;font-weight:700;font-size:17px;padding:13px 24px;border-radius:999px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+@media(hover:hover) and (pointer:fine){.btn:hover,.row .order:hover,.panel .order:hover{filter:brightness(1.08)}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .marquee .track,.badge svg{animation:none}
+ *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="#"><span class="g">G</span><span>قولدن<small>GOLDEN</small></span></a>
+<nav><a href="#signature">توقيعنا</a><a href="#menu">المنيو</a><a href="#visit">زورنا</a></nav>
+<a class="callbtn" href="tel:+218918812333">0918812333</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="where">السلماني — مقابل جزيرة الجرات، بنغازي</p>
+<h1>قولدن</h1>
+<p class="latin">GOLDEN FAST FOOD</p>
+<p class="slogan">الذوق اللي يفرض نفسه. توستر وبرجر فرن وديناميت، سخونين لعند الساعة 1 ليلاً.</p>
+<div class="cta"><a class="btn red" href="#menu">شوف المنيو واطلب</a><a class="btn ghost" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener">اطلب واتساب</a></div>
+</div>
+<div class="heroimg">
+<img src="assets/hero-burger.jpg" alt="برجر قولدن — صورة توضيحية" width="900" height="600" fetchpriority="high">
+<div class="badge" aria-hidden="true">
+
+<div class="core">لعند<br>1 ليلاً</div></div>
+</div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<section class="facts"><div class="wrap">
+<div><b>العنوان</b>السلماني، مقابل جزيرة الجرات — بنغازي</div>
+<div><b>الدوام</b>يومياً من 1 ظهراً لعند 1 ليلاً، والجمعة من 3 عصراً</div>
+<div><b>التوصيل</b>عبر بريستو وكليك شوب، أو اتصل بينا مباشرة</div>
+<div><b>الدفع</b>متوفرة الخدمات المصرفية</div>
+</div></section>
+
+<section class="sig wrap" id="signature">
+<h2>توقيع قولدن</h2>
+<p class="sub">ثلاثة أصناف الناس ترجع على خاطرها. جرّب واحد، وبعدها قرّر بنفسك.</p>
+<div class="panels">
+<article class="panel"><img src="assets/toaster.jpg" alt="توستر قولدن — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="body"><h3>توستر قولدن</h3><p>قطع دجاج كرسبي وبطاطا وصوصات في سندوتش حجمه يتكلم بنفسه — أقوى سندوتش عندنا والأكثر مبيعاً.</p>
+<div class="foot"><span class="price">0 د.ل</span><a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D9%88%D8%B3%D8%AA%D8%B1%20%D9%82%D9%88%D9%84%D8%AF%D9%86%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener">اطلب واتساب</a></div></div></article>
+<article class="panel"><img src="assets/hero.jpg" alt="برجر فرن — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="body"><h3>برجر فرن</h3><p>يطلع من الفرن سخون ومليان جبنة ذائبة. جو برا يبي برجر فرن سخون ومليان طعم.</p>
+<div class="foot"><span class="price">0 د.ل</span><a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D8%AC%D8%B1%20%D9%81%D8%B1%D9%86%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener">اطلب واتساب</a></div></div></article>
+<article class="panel"><img src="assets/wrap.jpg" alt="الديناميت — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="body"><h3>الديناميت</h3><p>من أصناف سوبر قولدن المميزة: سندوتش مليان نكهات وصوصات وموتزاريلا ما لهاش حل.</p>
+<div class="foot"><span class="price">0 د.ل</span><a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%8A%D8%AA%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener">اطلب واتساب</a></div></div></article>
+</div></section>
+
+<main class="menu wrap" id="menu">
+<h2>المنيو</h2>
+<p class="sub">دوّر على صنفك، واضغط «اطلب واتساب» — توصلك رسالة جاهزة باسم الصنف. الأسعار في هذي النسخة التجريبية 0 د.ل وتتثبت مع المطعم.</p>
+<div class="tools">
+<input id="search" type="search" placeholder="دوّر: توستر، زنجر، كبدة، بيتزا…" aria-label="ابحث في المنيو">
+<div class="chips"><button class="chip on" data-go="cat-sign">توقيع قولدن</button><button class="chip" data-go="cat-sand">سندوتشات</button><button class="chip" data-go="cat-box">بوكسات وكومبو</button><button class="chip" data-go="cat-oven">الفرن والبيتزا</button><button class="chip" data-go="cat-extra">إضافات ومشروبات</button></div>
+</div>
+<section class="cat" id="cat-sign" data-cat="sign"><h3>توقيع قولدن</h3><div class="rows"><article class="row" data-name="توستر قولدن قطع دجاج كرسبي وبطاطا وصوصات — الأكثر مبيعاً عندنا">
+<img src="assets/wrap2.jpg" alt="توستر قولدن — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>توستر قولدن<span class="tag">الأكثر مبيعاً</span></h4><p>قطع دجاج كرسبي وبطاطا وصوصات — الأكثر مبيعاً عندنا</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D9%88%D8%B3%D8%AA%D8%B1%20%D9%82%D9%88%D9%84%D8%AF%D9%86%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب توستر قولدن واتساب">اطلب واتساب</a></article><article class="row" data-name="مايتي توستر توستر بحجم أكبر للي جوعه كبير">
+<img src="assets/toaster.jpg" alt="مايتي توستر — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>مايتي توستر</h4><p>توستر بحجم أكبر للي جوعه كبير</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%A7%D9%8A%D8%AA%D9%8A%20%D8%AA%D9%88%D8%B3%D8%AA%D8%B1%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب مايتي توستر واتساب">اطلب واتساب</a></article><article class="row" data-name="الديناميت سندوتش مليان نكهات وصوصات وموتزاريلا">
+<img src="assets/wrap.jpg" alt="الديناميت — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>الديناميت<span class="tag">سوبر قولدن</span></h4><p>سندوتش مليان نكهات وصوصات وموتزاريلا</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%8A%D8%AA%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب الديناميت واتساب">اطلب واتساب</a></article><article class="row" data-name="دبل سلماني راب مشوي محمّل بالموتزاريلا، مع بطاطا وصوصات">
+<img src="assets/wrap2.jpg" alt="دبل سلماني — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>دبل سلماني</h4><p>راب مشوي محمّل بالموتزاريلا، مع بطاطا وصوصات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%AF%D8%A8%D9%84%20%D8%B3%D9%84%D9%85%D8%A7%D9%86%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب دبل سلماني واتساب">اطلب واتساب</a></article></div></section><section class="cat" id="cat-sand" data-cat="sand"><h3>سندوتشات</h3><div class="rows"><article class="row" data-name="شيش طاووق قطع دجاج متبّلة ومشوية على الطريقة الشامية">
+<img src="assets/fajita.jpg" alt="شيش طاووق — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>شيش طاووق</h4><p>قطع دجاج متبّلة ومشوية على الطريقة الشامية</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B4%D9%8A%D8%B4%20%D8%B7%D8%A7%D9%88%D9%88%D9%82%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب شيش طاووق واتساب">اطلب واتساب</a></article><article class="row" data-name="ساندوتش كفتة لحم كفتة لحم مشوية مع الخضرة والصوص">
+<img src="assets/wrap.jpg" alt="ساندوتش كفتة لحم — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>ساندوتش كفتة لحم</h4><p>كفتة لحم مشوية مع الخضرة والصوص</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4%20%D9%83%D9%81%D8%AA%D8%A9%20%D9%84%D8%AD%D9%85%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب ساندوتش كفتة لحم واتساب">اطلب واتساب</a></article><article class="row" data-name="ساندوتش كبدة إسكندراني كبدة على الطريقة الإسكندراني بالفلفل والليمون">
+<img src="assets/wrap.jpg" alt="ساندوتش كبدة إسكندراني — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>ساندوتش كبدة إسكندراني</h4><p>كبدة على الطريقة الإسكندراني بالفلفل والليمون</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4%20%D9%83%D8%A8%D8%AF%D8%A9%20%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D8%A7%D9%86%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب ساندوتش كبدة إسكندراني واتساب">اطلب واتساب</a></article><article class="row" data-name="ساندوتش اسكالوب مقلي — فطيرة اسكالوب مقلي مقرمش في فطيرة ساخنة">
+<img src="assets/chicken-burger.jpg" alt="ساندوتش اسكالوب مقلي — فطيرة — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>ساندوتش اسكالوب مقلي — فطيرة</h4><p>اسكالوب مقلي مقرمش في فطيرة ساخنة</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4%20%D8%A7%D8%B3%D9%83%D8%A7%D9%84%D9%88%D8%A8%20%D9%85%D9%82%D9%84%D9%8A%20%E2%80%94%20%D9%81%D8%B7%D9%8A%D8%B1%D8%A9%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب ساندوتش اسكالوب مقلي — فطيرة واتساب">اطلب واتساب</a></article><article class="row" data-name="اسكالوب مشوي اسكالوب مشوي خفيف مع الصوصات">
+<img src="assets/chicken-burger.jpg" alt="اسكالوب مشوي — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>اسكالوب مشوي</h4><p>اسكالوب مشوي خفيف مع الصوصات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A7%D8%B3%D9%83%D8%A7%D9%84%D9%88%D8%A8%20%D9%85%D8%B4%D9%88%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب اسكالوب مشوي واتساب">اطلب واتساب</a></article><article class="row" data-name="كرانشي كرسبي دجاج كرسبي مقرمش بصوص خاص">
+<img src="assets/chicken-burger.jpg" alt="كرانشي كرسبي — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>كرانشي كرسبي</h4><p>دجاج كرسبي مقرمش بصوص خاص</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%83%D8%B1%D8%A7%D9%86%D8%B4%D9%8A%20%D9%83%D8%B1%D8%B3%D8%A8%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب كرانشي كرسبي واتساب">اطلب واتساب</a></article><article class="row" data-name="زنجر صدر دجاج حار مقرمش">
+<img src="assets/chicken-burger.jpg" alt="زنجر — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>زنجر<span class="tag">حار</span></h4><p>صدر دجاج حار مقرمش</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب زنجر واتساب">اطلب واتساب</a></article><article class="row" data-name="زنجر دبل زنجر بقطعتين للي يحب الحار أكثر">
+<img src="assets/chicken-burger.jpg" alt="زنجر دبل — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>زنجر دبل<span class="tag">حار</span></h4><p>زنجر بقطعتين للي يحب الحار أكثر</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D8%AF%D8%A8%D9%84%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب زنجر دبل واتساب">اطلب واتساب</a></article></div></section><section class="cat" id="cat-box" data-cat="box"><h3>بوكسات وكومبو</h3><div class="rows"><article class="row" data-name="بوكس التوستر توستر مع بطاطا وصوصات في بوكس واحد">
+<img src="assets/toaster.jpg" alt="بوكس التوستر — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بوكس التوستر</h4><p>توستر مع بطاطا وصوصات في بوكس واحد</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%AA%D8%B1%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكس التوستر واتساب">اطلب واتساب</a></article><article class="row" data-name="بوكس برجر الدجاج برجر دجاج محمّل بالبطاطا، مع بطاطا وصوصين">
+<img src="assets/chicken-burger.jpg" alt="بوكس برجر الدجاج — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بوكس برجر الدجاج</h4><p>برجر دجاج محمّل بالبطاطا، مع بطاطا وصوصين</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%A8%D8%B1%D8%AC%D8%B1%20%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكس برجر الدجاج واتساب">اطلب واتساب</a></article><article class="row" data-name="بوكس كفتة لحم كفتة لحم مع بطاطا وصوصات">
+<img src="assets/hero.jpg" alt="بوكس كفتة لحم — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بوكس كفتة لحم</h4><p>كفتة لحم مع بطاطا وصوصات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%83%D9%81%D8%AA%D8%A9%20%D9%84%D8%AD%D9%85%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكس كفتة لحم واتساب">اطلب واتساب</a></article><article class="row" data-name="بوكس كبدة كبدة إسكندراني مع بطاطا وصوصات">
+<img src="assets/fajita.jpg" alt="بوكس كبدة — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بوكس كبدة</h4><p>كبدة إسكندراني مع بطاطا وصوصات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%83%D8%A8%D8%AF%D8%A9%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكس كبدة واتساب">اطلب واتساب</a></article><article class="row" data-name="بوكس فاهيتا دجاج فاهيتا دجاج مع بطاطا وصوصات">
+<img src="assets/fajita.jpg" alt="بوكس فاهيتا دجاج — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بوكس فاهيتا دجاج</h4><p>فاهيتا دجاج مع بطاطا وصوصات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%81%D8%A7%D9%87%D9%8A%D8%AA%D8%A7%20%D8%AF%D8%AC%D8%A7%D8%AC%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكس فاهيتا دجاج واتساب">اطلب واتساب</a></article><article class="row" data-name="كومبو تشكن بانيه مشوي تشكن بانيه مشوي مع الإضافات">
+<img src="assets/hero.jpg" alt="كومبو تشكن بانيه مشوي — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>كومبو تشكن بانيه مشوي</h4><p>تشكن بانيه مشوي مع الإضافات</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%20%D8%AA%D8%B4%D9%83%D9%86%20%D8%A8%D8%A7%D9%86%D9%8A%D9%87%20%D9%85%D8%B4%D9%88%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب كومبو تشكن بانيه مشوي واتساب">اطلب واتساب</a></article></div></section><section class="cat" id="cat-oven" data-cat="oven"><h3>الفرن والبيتزا</h3><div class="rows"><article class="row" data-name="برجر فرن برجر يطلع من الفرن سخون ومليان جبنة ذائبة">
+<img src="assets/hero.jpg" alt="برجر فرن — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>برجر فرن<span class="tag">من الفرن</span></h4><p>برجر يطلع من الفرن سخون ومليان جبنة ذائبة</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D8%AC%D8%B1%20%D9%81%D8%B1%D9%86%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب برجر فرن واتساب">اطلب واتساب</a></article><article class="row" data-name="بيتزا دجاج بيتزا دجاج بالموتزاريلا من فرن قولدن">
+<img src="assets/pizza.jpg" alt="بيتزا دجاج — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بيتزا دجاج</h4><p>بيتزا دجاج بالموتزاريلا من فرن قولدن</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7%20%D8%AF%D8%AC%D8%A7%D8%AC%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بيتزا دجاج واتساب">اطلب واتساب</a></article><article class="row" data-name="بيتزا مارغريتا صلصة طماطم وموتزاريلا وريحان">
+<img src="assets/pizza.jpg" alt="بيتزا مارغريتا — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بيتزا مارغريتا<span class="tag demo">تجريبي</span></h4><p>صلصة طماطم وموتزاريلا وريحان</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7%20%D9%85%D8%A7%D8%B1%D8%BA%D8%B1%D9%8A%D8%AA%D8%A7%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بيتزا مارغريتا واتساب">اطلب واتساب</a></article><article class="row" data-name="فطيرة جبنة فطيرة محشوة بالجبنة تطلع سخونة من الفرن">
+<img src="assets/pizza.jpg" alt="فطيرة جبنة — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>فطيرة جبنة<span class="tag demo">تجريبي</span></h4><p>فطيرة محشوة بالجبنة تطلع سخونة من الفرن</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%81%D8%B7%D9%8A%D8%B1%D8%A9%20%D8%AC%D8%A8%D9%86%D8%A9%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب فطيرة جبنة واتساب">اطلب واتساب</a></article></div></section><section class="cat" id="cat-extra" data-cat="extra"><h3>إضافات ومشروبات</h3><div class="rows"><article class="row" data-name="بطاطا مقلية بطاطا ذهبية مقرمشة">
+<img src="assets/fries.jpg" alt="بطاطا مقلية — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بطاطا مقلية<span class="tag demo">تجريبي</span></h4><p>بطاطا ذهبية مقرمشة</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7%20%D9%85%D9%82%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بطاطا مقلية واتساب">اطلب واتساب</a></article><article class="row" data-name="بطاطا بالجبنة بطاطا مغطاة بالجبنة الذائبة">
+<img src="assets/fries.jpg" alt="بطاطا بالجبنة — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>بطاطا بالجبنة<span class="tag demo">تجريبي</span></h4><p>بطاطا مغطاة بالجبنة الذائبة</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7%20%D8%A8%D8%A7%D9%84%D8%AC%D8%A8%D9%86%D8%A9%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب بطاطا بالجبنة واتساب">اطلب واتساب</a></article><article class="row" data-name="صوص إضافي صوص قولدن الخاص">
+<img src="assets/fries.jpg" alt="صوص إضافي — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>صوص إضافي<span class="tag demo">تجريبي</span></h4><p>صوص قولدن الخاص</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B5%D9%88%D8%B5%20%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب صوص إضافي واتساب">اطلب واتساب</a></article><article class="row" data-name="سلطة كول سلو سلطة ملفوف كريمية">
+<img src="assets/fries.jpg" alt="سلطة كول سلو — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>سلطة كول سلو<span class="tag demo">تجريبي</span></h4><p>سلطة ملفوف كريمية</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%84%D8%B7%D8%A9%20%D9%83%D9%88%D9%84%20%D8%B3%D9%84%D9%88%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب سلطة كول سلو واتساب">اطلب واتساب</a></article><article class="row" data-name="مشروب غازي مشروب غازي مثلج">
+<img src="assets/cola.jpg" alt="مشروب غازي — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>مشروب غازي<span class="tag demo">تجريبي</span></h4><p>مشروب غازي مثلج</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%B4%D8%B1%D9%88%D8%A8%20%D8%BA%D8%A7%D8%B2%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب مشروب غازي واتساب">اطلب واتساب</a></article><article class="row" data-name="ماء معدني قنينة ماء صغيرة">
+<img src="assets/cola.jpg" alt="ماء معدني — صورة توضيحية" loading="lazy" width="800" height="600">
+<div class="rinfo"><h4>ماء معدني<span class="tag demo">تجريبي</span></h4><p>قنينة ماء صغيرة</p></div>
+<div class="rprice">0 <small>د.ل</small></div>
+<a class="order" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%A7%D8%A1%20%D9%85%D8%B9%D8%AF%D9%86%D9%8A%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener" aria-label="اطلب ماء معدني واتساب">اطلب واتساب</a></article></div></section>
+<p class="empty" id="empty">ما لقينا صنف بهذا الاسم — جرّب كلمة ثانية، أو اتصل بينا على 0918812333</p>
+</main>
+
+<footer class="visit" id="visit"><div class="wrap">
+<h2>قولدن ديما في انتظاركم</h2>
+<div class="grid">
+<div>
+<p>السلماني، مقابل جزيرة الجرات — بنغازي.<br>
+نستقبلوا طلباتكم يومياً من 1 ظهراً لعند 1 ليلاً (الجمعة من 3 عصراً).<br>
+التوصيل عبر بريستو وكليك شوب، والدفع بالخدمات المصرفية متوفر.</p>
+</div>
+<div class="phones">
+<a href="tel:+218918812333">091 881 2333</a>
+<a href="tel:+218920910050">092 091 0050</a>
+<a href="tel:+218925620498">092 562 0498</a>
+</div>
+</div>
+<p class="legal">نسخة تجريبية للعرض من واجهة WAJHA — الأسعار المعروضة 0 د.ل مؤقتاً، والأصناف الموسومة «تجريبي» والصور توضيحية لحين اعتماد المطعم للمنيو والصور الرسمية.</p>
+</div></footer>
+
+<a class="floatwa" href="https://wa.me/218918812333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D9%88%D9%84%D8%AF%D9%86" target="_blank" rel="noopener">اطلب واتساب</a>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+"use strict";
+var mq=document.getElementById('mq');
+var words=['توستر قولدن','برجر فرن','الديناميت','دبل سلماني','بيتزا دجاج','زنجر','كبدة إسكندراني','بوكسات'];
+var half=words.map(function(w){return '<span>'+w+' <b>★</b></span>'}).join('');
+mq.innerHTML=half+half;
+/* search */
+var input=document.getElementById('search'),rows=[].slice.call(document.querySelectorAll('.row')),
+cats=[].slice.call(document.querySelectorAll('.cat')),empty=document.getElementById('empty');
+function norm(s){return s.replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').trim()}
+input.addEventListener('input',function(){
+ var q=norm(input.value),any=false;
+ rows.forEach(function(r){var show=!q||norm(r.dataset.name).indexOf(q)>-1;r.style.display=show?'':'none';if(show)any=true});
+ cats.forEach(function(c){var vis=[].slice.call(c.querySelectorAll('.row')).some(function(r){return r.style.display!=='none'});c.style.display=vis?'':'none'});
+ empty.style.display=any?'none':'block';
+});
+/* chips */
+document.querySelectorAll('.chip').forEach(function(ch){
+ ch.addEventListener('click',function(){
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});
+  ch.classList.add('on');
+  document.getElementById(ch.dataset.go).scrollIntoView({behavior:'smooth'});
+ });
+});
+/* motion */
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(window.gsap&&!reduced){
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from('.hero h1',{y:50,duration:.8,ease:'power3.out'});
+ gsap.from('.hero .where,.hero .latin,.hero .slogan,.hero .cta',{y:22,duration:.7,stagger:.09,delay:.15,ease:'power3.out'});
+ gsap.from('.heroimg img',{x:-50,rotate:-3,duration:.9,delay:.1,ease:'power3.out'});
+ gsap.to('.heroimg img',{y:-14,rotation:1.2,duration:2.6,yoyo:true,repeat:-1,ease:'sine.inOut',delay:1.1});
+ gsap.utils.toArray('.panel').forEach(function(p,i){
+  gsap.from(p,{y:44,duration:.7,delay:i*.1,ease:'power3.out',
+   scrollTrigger:{trigger:p,start:'top 88%'}});
+ });
+ gsap.utils.toArray('.cat').forEach(function(c){
+  gsap.from(c.querySelectorAll('.row'),{y:20,duration:.5,stagger:.05,ease:'power2.out',
+   scrollTrigger:{trigger:c,start:'top 85%'}});
+ });
+}
+})();
+</script>
+</body>
+</html>
